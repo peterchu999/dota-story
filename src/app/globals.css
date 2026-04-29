@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0D1117;
+  --surface: #161B22;
+  --border: #21262D;
+  --red: #C23B2E;
+  --gold: #FFD700;
+  --text: #E6EDF3;
+  --muted: #8B949E;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+/* Badge tier colors */
+.tier-bronze { color: #cd7f32; }
+.tier-silver { color: #c0c0c0; }
+.tier-gold   { color: #ffd700; }
+
+.bg-tier-bronze { background-color: #cd7f3220; border-color: #cd7f32; }
+.bg-tier-silver { background-color: #c0c0c020; border-color: #c0c0c0; }
+.bg-tier-gold   { background-color: #ffd70020; border-color: #ffd700; }
